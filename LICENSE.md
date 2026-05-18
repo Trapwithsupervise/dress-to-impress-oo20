@@ -1,4 +1,4 @@
-#  
+#  Premium plants vs brainrots scripts is the best plants vs brainrots scripts with auto-upgrade and speed. Safe, reliable, and optimized for maximum performance.
 
 
 
